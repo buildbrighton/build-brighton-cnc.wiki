@@ -7,10 +7,17 @@
 | Number of axes     | 3                  |
 | Spindle controller | Huanyang HY02D223B |
 
+## Original Control Board
+The original controller in the CNC machine was an ISEL IMC4. This controller required the use of a specific (and old) version of [Galaad](http://www.galaad.net/home-eng.html) in order to control the machine.
+
+Somebody on a forum [reverse engineered the control board](https://www.mikrocontroller.net/topic/367459), which has provided a very useful schematic that has aided the refitting of the machine.
+
+![IMC4 Controller Schematic](https://raw.githubusercontent.com/buildbrighton/build-brighton-cnc/main/images/original_controller_schematic.png)
+
 ## Axis connections
 The stepper motors and end stop switches for each axis are connected to the main board via a cable with a DB-9 connector.
-The pinouts were derived from [the schematic at this website](https://www.mikrocontroller.net/topic/367459) that was reverse engineered from the CNC machine's original controller board.
-Note: These still need to be tested, so are not guaranteed to be 100% correct.
+The pinouts were derived from the above schematic.
+*Note*: This still needs to be tested, so is not guaranteed to be 100% correct.
 
 | Pin number | Connection     |
 |------------|----------------|
@@ -23,3 +30,11 @@ Note: These still need to be tested, so are not guaranteed to be 100% correct.
 | 7          | Limit Switch   |
 | 8          | N/C            |
 | 9          | Limit Switch   |
+
+## New Control Hardware
+The new CNC controller consists of the following hardware:
+
+* An [MKS DLC32](https://github.com/makerbase-mks/MKS-DLC32) ESP32-based controller board running the [FluidNC](https://github.com/bdring/FluidNC) firmware
+* A 600W 36V switching power supply
+* 3 x DM556 (clone) stepper driver modules
+* A TTL to RS485 module for driving the spindle controller
