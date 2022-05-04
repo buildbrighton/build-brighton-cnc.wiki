@@ -7,6 +7,13 @@
 | Number of axes     | 3                  |
 | Spindle controller | Huanyang HY02D223B |
 
+### Z axis stepper
+| Specification    | Value                 |
+|------------------|-----------------------|
+| Model            | Nanotec 4T5618M3300-A |
+| Max Current      | 3A                    |
+| Degrees per step | 1.8                   |
+
 ## Original Control Board
 The original controller in the CNC machine was an ISEL IMC4. This controller required the use of a specific (and old) version of [Galaad](http://www.galaad.net/home-eng.html) in order to control the machine.
 
