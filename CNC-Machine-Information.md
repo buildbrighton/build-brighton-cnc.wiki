@@ -9,6 +9,7 @@
 
 ## Axis connections
 The stepper motors and end stop switches for each axis are connected to the main board via a cable with a DB-9 connector.
+The pinouts were derived from [the schematic at this website](https://www.mikrocontroller.net/topic/367459) that was reverse engineered from the CNC Machine's original controller board.
 Note: These still need to be tested, so are not guaranteed to be 100% correct.
 
 | Pin number | Connection     |
