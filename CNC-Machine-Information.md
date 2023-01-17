@@ -32,7 +32,7 @@ The pinouts were derived from the above schematic.
 | 2          | Motor Phase A- |
 | 3          | Motor Phase B+ |
 | 4          | Motor Phase B- |
-| 5          | Limit V+       |
+| 5          | ?              |
 | 6          | N/C            |
 | 7          | Limit Switch   |
 | 8          | N/C            |
