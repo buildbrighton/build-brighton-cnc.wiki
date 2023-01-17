@@ -46,7 +46,7 @@ The new CNC controller consists of the following hardware:
 * 3 x DM556 (clone) stepper driver modules
 * A TTL to RS485 module for driving the spindle controller
 
-![IMC4 Controller Schematic](https://raw.githubusercontent.com/buildbrighton/build-brighton-cnc/main/images/dlc32_sch.pdf)
+[IMC4 Controller Schematic](https://raw.githubusercontent.com/buildbrighton/build-brighton-cnc/main/images/dlc32_sch.pdf)
 
 ### RS485 modification
 
