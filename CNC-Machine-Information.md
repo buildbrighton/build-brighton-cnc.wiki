@@ -45,3 +45,9 @@ The new CNC controller consists of the following hardware:
 * A 600W 36V switching power supply
 * 3 x DM556 (clone) stepper driver modules
 * A TTL to RS485 module for driving the spindle controller
+
+![IMC4 Controller Schematic](https://raw.githubusercontent.com/buildbrighton/build-brighton-cnc/main/images/dlc32_sch.pdf)
+
+### RS485 modification
+
+A set of leads have been soldered directly to the ESP32 module, which utilise 2 unused UART pins (marked pin 17 and 18 on the DLC32 schematic). These leads will be connected to an RS485 controller module, which we will use to control the spindle.
