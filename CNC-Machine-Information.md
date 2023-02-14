@@ -49,7 +49,7 @@ There are seven buttons and switches on the front panel of the machine.
 | Left Upper     | Push Button, Red               | Stop Cycle |
 | Far Left Lower | Push Button, White Illum.      |  Cover Latch |
 | Far Right Upper| Mushroom E-Stop Button | Emergency Stop |
-| Right Upper    | Push Button, Red (Illum.?)   | Power On |
+| Right Upper    | Push Button, Green (Illum.)   | Power On |
 | Far Right Lower| DPST Rocker, Red (Illum.?)   | Main Power Switch |
 | Right Lower    | Key Switch   | "Test/Run" |
 
