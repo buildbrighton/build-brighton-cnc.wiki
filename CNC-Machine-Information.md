@@ -59,7 +59,7 @@ The E-stop button contact block is a Schlegel AT2, with 2NC+2NO contacts.
 
 The key switch contact block is a TH Contact 593561-020 for TH25 switches. There does not appear to be a key for this switch.
 
-
+The door interlock is a SCHMERSAL AZM 170-02zk-2321.
 
 ## New Control Hardware
 The new CNC controller consists of the following hardware:
